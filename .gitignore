@@ -1,0 +1,11 @@
+.env
+echo "chroma_db/"
+# ChromaDB directories
+chroma_db*/
+*.bin
+
+# ChromaDB directories and large files
+chroma_db*/
+*.bin
+__pycache__/
+.env
